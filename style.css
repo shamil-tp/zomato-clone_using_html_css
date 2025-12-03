@@ -1,0 +1,351 @@
+@font-face {
+    font-family: 'Lexend';
+    src: url('./Lexend/Lexend-VariableFont_wght.ttf');
+    font-style: normal;
+}
+
+.hero__section {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.hero__section--video {
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: -2;
+    object-fit: cover;
+}
+
+.hero__heading {
+    width: 50%;
+    font-size: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    font-weight: 900;
+    color: white;
+    font-family: 'Lexend';
+}
+
+.video__overlay {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    z-index: -1;
+}
+
+.hero__app-redirect--container {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10;
+
+    /* flex-direction: column; */
+}
+
+.hero__app-redirect--container img {
+    width: 250px;
+    transition: .75s;
+}
+
+.hero__app-redirect--container img:hover {
+    transform: scale(1.1);
+}
+
+.hero__app-redirect--right img {
+    width: 225px;
+}
+
+.intro__section {
+    width: 100%;
+    /* background-image: url('https://b.zmtcdn.com/data/o2_assets/901001826baf04838b1bf505176ff0b11742453501.png'); */
+    /* height: 100vh; */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.intro__background-image {
+    width: 100%;
+    position: absolute;
+    left: 0%;
+    top: 0%;
+    z-index: -2;
+    height: 100%;
+}
+
+.intro__texts--container {
+    width: 50%;
+    color: rgb(255, 102, 85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 75px;
+    font-weight: 700;
+    flex-direction: column;
+    line-height: 0.9;
+    /* border: 2px solid red; */
+    /* padding-top: 5%; */
+}
+
+.intro__texts--container .subtext {
+    color: rgb(63, 63, 86);
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.2;
+    /* padding-top: 20px; */
+
+}
+
+.intro__info--container {
+    border: 1px solid rgb(255, 225, 225);
+    box-shadow: 10px 13px 36px 8px rgba(0, 0, 0, 0.11);
+    border-radius: 10px;
+    width: 60%;
+    margin:2% 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-size: 35px;
+    font-weight: 700;
+    background-color: white;
+}
+
+.img__width {
+    width: 50%;
+}
+
+.display__flex {
+    display: flex;
+}
+
+.floating__images {
+    position: absolute;
+    z-index: 4;
+}
+
+.floating__image1 {
+    width: 300px;
+    top: 23%;
+    left: 15%;
+}
+
+.floating__image2 {
+    width: 50px;
+    top: 10%;
+    left: 30%;
+}
+
+.floating__image3 {
+    width: 190px;
+    top: 5%;
+    left: 80%;
+}
+
+.floating__image4 {
+    width: 80px;
+    top: 80%;
+    left: 10%;
+}
+
+.floating__image5 {
+    width: 250px;
+    top: 35%;
+    left: 70%;
+}
+
+.features__section {
+    background-image: linear-gradient(to top, white, rgb(255, 214, 210));
+    /* border-bottom-left-radius: 50% 20%; */
+    /* border-bottom-right-radius: 50% 20%; */
+    /* margin-bottom: 40px; */
+}
+
+.features__lists--container {
+    width: 75%;
+    border: 2px solid rgba(0, 0, 0, 0);
+    height: 40vh;
+    margin-bottom: 10%;
+    /* position: relative; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.iphone__img {
+    /* height: 100%; */
+    /* position: absolute; */
+    /* top: 50%; */
+    /* left: 50%; */
+    /* translate: -50% -50%; */
+}
+
+.features__lists--left {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.features__lists--right {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.features__lists--center {
+    background-image: url('https://b.zmtcdn.com/data/o2_assets/3f7e2757e62fd22592b879bd56b666011742294630.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-size: contain;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature__card {
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    -webkit-box-shadow: 10px 14px 15px -11px rgba(0, 0, 0, 0.2);
+    box-shadow: 10px 14px 15px -11px rgba(0, 0, 0, 0.2);
+    position: absolute;
+}
+
+.feature__card--image {
+    width: 100%;
+}
+
+.card__item--1 {
+    top: 5%;
+    left: 45%;
+}
+
+.card__item--2 {
+    top: 10%;
+    left: 15%;
+}
+
+.card__item--3 {
+    top: 60%;
+    left: 45%;
+}
+
+.card__item--4 {
+    top: 65%;
+    left: 15%;
+}
+
+.card__item--5 {
+    top: 5%;
+    left: 45%;
+}
+
+.card__item--6 {
+    top: 10%;
+    left: 15%;
+}
+
+.card__item--7 {
+    top: 60%;
+    left: 45%;
+}
+
+.card__item--8 {
+    top: 65%;
+    left: 15%;
+}
+
+.zomato__gold--section {
+    padding-top: 10px;
+    width: 100%;
+    /* height: 100vh; */
+    background-color: black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* padding: 10%; */
+    /* box-sizing: border-box; */
+}
+.zomato__gold--image{
+    margin-top: 10px;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.zomato__gold--image img{
+    width: 100%;
+}
+.gold__text{
+color: goldenrod;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+.zomato__gold--subtext{
+    text-align: center;
+}
+.gold__benefits--container{
+    width: 100%;
+    display: flex;
+}
+.gold__benefits--image{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gold__benefits--image img{
+    width: 100px;
+}
+.gold__benefits--image p{
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 400;
+    color: white;
+}
+.eternal__logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.eternal__side-heading{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.eternal__cards{
+    width: calc(90%/4);
+    border: 2px solid red;
+}
+.eternal__card--image img{
+    width: 100%;
+}
